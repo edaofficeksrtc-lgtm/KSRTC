@@ -1,0 +1,24 @@
+1219:  const filteredEmployees = employees.filter((emp) => {
+1287:  const filteredEmployeesData = filteredEmployees.map((e) => ({
+1610:  const eligibleTransfersData = filteredEmployees
+1621:  const workArrangementsData = filteredEmployees
+1634:  const lightDutyData = filteredEmployees
+1643:  const otherDutyData = filteredEmployees
+1652:  const badaliData = filteredEmployees
+1662:  const expiredWaData = filteredEmployees
+2498:                        data={filteredEmployeesData}
+2608:                                checked={selectedEmployeeIds.length === filteredEmployees.length && filteredEmployees.length > 0}
+2611:                                    setSelectedEmployeeIds(filteredEmployees.map(emp => emp.id));
+2686:                          filteredEmployees,
+3201:                            filteredEmployees.filter((e) => e.isEligible),
+3261:                          {filteredEmployees.filter((e) => e.isEligible)
+3512:                            filteredEmployees.filter(
+3600:                          {filteredEmployees.filter(
+3680:                            filteredEmployees.filter((e) => e.lightDutyAs),
+3707:                          {filteredEmployees.filter((e) => e.lightDutyAs)
+3784:                            filteredEmployees.filter((e) => e.workingAs),
+3811:                          {filteredEmployees.filter((e) => e.workingAs)
+3886:                            filteredEmployees.filter((e) => e.isBadali),
+3907:                          {filteredEmployees.filter((e) => e.isBadali)
+4153:                        {filteredEmployees
+4492:                            filteredEmployees
